@@ -2,11 +2,18 @@
 
 현재 Devsisters에서 **쿠키런: 킹덤** 클라이언트를 개발하고 있습니다.
 
-AI-native 하게 일하기 위해 다양한 시도들을 하고 있습니다.
-그 중 가장 공을 들이고 있는 프로젝트는 Threadrove 라는 ai orchestration 프로그램입니다.
+----
+
+AI 시대에 무엇을 해야하는가 고민을 계속 해왔고, 앞으로 나는 어떻게 일해야 하는가 무엇을 고민해야하는가 계속 생각을 하고 있습니다.
+
+**AI-native** 하게 일하기 위해 무엇을 해야하는가 고민을 계속 했고, 그 첫 시도로 다음 작업을 하게 되었습니다.
+**Threadrove** 라는 ai orchestration 프로그램입니다.
 현재는 단순 오케스트레이션으로서의 역할을 하고 있지만, 점차 비서역할까지 수행하는 것을 생각하고 있습니다.
 
 · [Threadrove](https://padamu1.github.io/Threadrove/)
+
+AI-native 하게 일한다고 해서 모든 것을 AI 한테 맞기고 AI 가 다 만들도록 해야 한다가 아닙니다.
+**툴**, **라이브러리화** 할 수 있는 것은 미리해두어서 AI가 자율적인 판단으로 규칙을 벗어나는 일이 없도록 잡아줘야 합니다.
 
 · [SimulLink](https://github.com/SimulFactory/SimulLink) 
 
