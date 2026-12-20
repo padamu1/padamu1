@@ -1,8 +1,12 @@
-# Sunoh Kim · 게임 클라이언트·서버 개발자
+# Sunoh Kim · AI-native software engineer
 
 현재 Devsisters에서 **쿠키런: 킹덤** 클라이언트를 개발하고 있습니다.
 
-게임 클라이언트와 서버를 연결하는 C# 네트워크 라이브러리 **SimulLink**를 만들었고, SimulFactory에서 개발한 게임 세 편을 Steam에 출시했습니다. 
+AI-native 하게 일하기 위해 다양한 시도들을 하고 있습니다.
+그 중 가장 공을 들이고 있는 프로젝트는 Threadrove 라는 ai orchestration 프로그램입니다.
+현재는 단순 오케스트레이션으로서의 역할을 하고 있지만, 점차 비서역할까지 수행하는 것을 생각하고 있습니다.
+
+· [Threadrove](https://padamu1.github.io/Threadrove/)
 
 · [SimulLink](https://github.com/SimulFactory/SimulLink) 
 
