@@ -25,7 +25,7 @@ AI-native 하게 일한다고 해서 모든 것을 AI 한테 맞기고 AI 가 �
 
 | 기간 | 회사 · 직책 | 담당한 일 |
 |---|---|---|
-| 2025.09–현재 | **Devsisters · Studio Kingdom** · Kingdom Client Software Engineer | 쿠키런: 킹덤 CI/CD, 번들 리소스 관리, Unity UI(UGUI) |
+| 2025.09–현재 | **Devsisters · Studio Kingdom** · Kingdom Client Software Engineer | 쿠키런: 킹덤 컨텐츠 개발, CI/CD, 번들 리소스 관리 |
 | 2022.05–2025.09 | **Z5** · Game Client Engineer | 메타토이시티와 픽셀히어로즈 어드벤처의 클라이언트와 서버를 개발했습니다. 두 게임 모두 클라이언트 개발부터 배포까지 맡았고, 서버 통신에 직접 만든 SimulLink를 적용했습니다. |
 
 ## Steam 출시작 (SimulFactory 2인팀)
