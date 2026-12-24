@@ -33,3 +33,6 @@ AI-native 하게 일한다고 해서 모든 것을 AI 한테 맞기고 AI 가 �
 - **SimulFactory:Robo fencing** · 벽을 끼고 로봇들이 펜싱을 하면서 능력카드를 사용하는 게임입니다. [Steam](https://store.steampowered.com/app/5013560/)
 - **SimulLogistics: RoboHands** · 물류센터에서 로봇의 팔을 조작해 상자를 집고 컨베이어 벨트에 올리는 시뮬레이션입니다. [Steam](https://store.steampowered.com/app/4800840/)
 - **SimulDrone** · 드론 시뮬레이션입니다. 비행을 기록하고 리플레이를 할 수 있습니다. [Steam](https://store.steampowered.com/app/1892500/)
+
+
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=padamu1)](https://github.com/stats-organization/github-stats-extended)
